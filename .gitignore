@@ -1,0 +1,20 @@
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Local runtime logs & traces
+aegis_audit.jsonl
+aegis_ledger.jsonl
+aegis_traces.json
+*.log
+
+# OS / IDE / secrets
+.env
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
