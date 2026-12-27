@@ -1,0 +1,19 @@
+{
+  "valid_api_keys": {
+    "aegis-dev-key-001": "analyst",
+    "aegis-admin-key-999": "admin",
+    "aegis-intern-key-101": "intern"
+  },
+  "blocked_ips": [
+    "192.0.2.99",
+    "203.0.113.50",
+    "10.99.99.99"
+  ],
+  "blocked_keywords": [
+    "rm -rf /",
+    "drop table",
+    "drop database",
+    "truncate table",
+    "cat /etc/passwd"
+  ]
+}
