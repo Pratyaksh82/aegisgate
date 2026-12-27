@@ -25,10 +25,10 @@ aegisgate/
 | Track | Owner | GitHub | Branch | Owned Directory |
 | :--- | :--- | :--- | :--- | :--- |
 | 1. Proxy & CLI | Pratyaksh Kumar | `@Pratyaksh82` | `feat/proxy-cli` | `aegisgate/pipeline.py`, `aegisgate/proxy/` |
-| 2. Firewall Engine | Kushagra Arya | `@Kushagra-arya1` | `feat/firewall` | `aegisgate/firewall/` |
+| 2. Firewall Engine | Praveen Pawar | `@Praveen-1881` | `feat/firewall` | `aegisgate/firewall/` |
 | 3. Schemas & Contracts | Krishna Kumar Sahu | `@krishnasahu0027` | `feat/schemas` | `aegisgate/schemas/` |
 | 4. Policy & Auth | Ritika Gour | `@ritikafullstack` | `feat/policy-auth` | `aegisgate/policy/` |
-| 5. Audit Logs & QA | Praveen Pawar | `@Praveen-1881` | `feat/logs-testing` | `aegisgate/logs/`, `tests/` |
+| 5. Audit Logs & QA | Kushagra Arya | `@Kushagra-arya1` | `feat/logs-testing` | `aegisgate/logs/`, `tests/` |
 
 ## Setup (Local Testing)
 
